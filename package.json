@@ -24,7 +24,7 @@
     "@cloudflare/workers-types": "^5.20261209.1",
     "@types/node": "^26.6.11",
     "@typescript-eslint/eslint-plugin": "^8.74.0",
-    "@typescript-eslint/parser": "^8.74.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "@vitest/ui": "^5.1.2",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.1.9",
